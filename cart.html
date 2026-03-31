@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping cart</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>Coffee</h1>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="product.html">Product</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact us</a></li>
+                <li><a href="cart.html"><i class="fa-solid fa-cart-arrow-down"></i></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- cart section -->
+    <section class="cart-section">
+        <table class="cart-table">
+            <tr>
+                <th>Product</th>
+                <th>Quantity</th>
+                <th>Subtotal</th>
+            </tr>
+            <tr>
+                <td>
+                    <div class="cart-info">
+                        <img src="image/coffee1.jpg" alt="coffee1">
+                        <div>
+                            <p class="title">Coffee1</p>
+                            <small>$23.00</small> <br>
+                            <a href="#" class="removeBtn">Remove</a>
+                        </div>
+                    </div>
+                </td>
+                <td>
+                    <input type="number" name="number" id="number" value="1" min="1" max="10">
+                </td>
+                <td>
+                    <p>$23.00</p>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <div class="cart-info">
+                        <img src="image/coffee2.jpg" alt="coffee2">
+                        <div>
+                            <p class="title">Coffee2</p>
+                            <small>$23.00</small> <br>
+                            <a href="#" class="removeBtn">Remove</a>
+                        </div>
+                    </div>
+                </td>
+                <td>
+                    <input type="number" name="number" id="number" value="2" min="1" max="10">
+                </td>
+                <td>
+                    <p>$46.00</p>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <div class="cart-info">
+                        <img src="image/coffee3.png" alt="coffee3">
+                        <div>
+                            <p class="title">Coffee3</p>
+                            <small>$21.00</small> <br>
+                            <a href="#" class="removeBtn">Remove</a>
+                        </div>
+                    </div>
+                </td>
+                <td>
+                    <input type="number" name="number" id="number" value="3" min="1" max="10">
+                </td>
+                <td>
+                    <p>$63.00</p>
+                </td>
+            </tr>
+        </table>
+
+        <div class="total-price">
+            <table>
+                <tr>
+                    <td>Subtotal</td>
+                    <td>$100.00</td>
+                </tr>
+                <tr>
+                    <td>Tax</td>
+                    <td>5%</td>
+                </tr>
+                <tr>
+                    <td>Total</td>
+                    <td>$105.00</td>
+                </tr>
+            </table>
+        </div>
+    </section>
+
+    <!-- footer -->
+    <footer>
+        <div>
+            <h4>Coffee</h4>
+            <p>Enjoy the finest coffee experience in town.</p>
+        </div>
+
+        <div>
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Product</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+        </div>
+        <div>
+            <h4>Know More</h4>
+            <ul>
+                <li>Blog</li>
+                <li>About Us</li>
+                <li>Privacy Policy</li>
+                <li>Terms of Service</li>
+            </ul>
+        </div>
+        <div>
+            <h4>Follow Us</h4>
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-tiktok"></i>
+            <i class="fa-brands fa-twitter"></i>
+        </div>
+    </footer>
+</body>
+</html>

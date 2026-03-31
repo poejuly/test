@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+<body onload="showpopup()">
+    <header>
+        <div class="logo">
+            <h1>Coffee</h1>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="product.html">Product</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact us</a></li>
+                <li><a href="cart.html"><i class="fa-solid fa-cart-arrow-down"></i></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- hero section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Welcome to Our Coffee Shop</h2>
+            <p>
+                Discover the finest coffee beans 
+                sourced from around the world.
+            </p>
+            <a href="#" class="hero-btn">Order Now</a>
+        </div>
+    </section>
+
+    <!-- feature section -->
+    <section class="feature">
+        <h2>Our Features</h2>
+        <div class="feature-container">
+            <div class="feature-box">
+                <img src="image/coffee1.jpg" alt="coffee1">
+                <h3>Premium Quality</h3>
+                <p>
+                    We source our coffee beans from the best 
+                    farms around the world to ensure premium quality.
+                </p>
+                <a href="#">Learn More</a>
+            </div> <!-- end of feature box -->
+            <div class="feature-box">
+                <img src="image/coffee2.jpg" alt="coffee2">
+                <h3>Organic Beans</h3>
+                <p>
+                    Our coffee beans are 100% organic and 
+                    sustainably sourced.
+                </p>
+                <a href="#">Learn More</a>
+            </div>
+            <div class="feature-box">
+                <img src="image/coffee3.png" alt="coffee3">
+                <h3>Premium Quality</h3>
+                <p>
+                    We source our coffee beans from the best 
+                    farms around the world to ensure premium quality.
+                </p>
+                <a href="#">Learn More</a>
+            </div>
+        </div>
+    </section> <!-- end of feature section -->
+
+    <!-- footer -->
+    <footer>
+        <div>
+            <h4>Coffee</h4>
+            <p>Enjoy the finest coffee experience in town.</p>
+        </div>
+
+        <div>
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Product</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+        </div>
+        <div>
+            <h4>Know More</h4>
+            <ul>
+                <li>Blog</li>
+                <li>About Us</li>
+                <li>Privacy Policy</li>
+                <li>Terms of Service</li>
+            </ul>
+        </div>
+        <div>
+            <h4>Follow Us</h4>
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-tiktok"></i>
+            <i class="fa-brands fa-twitter"></i>
+        </div>
+    </footer>
+
+    <!-- modal pop up box -->
+    <div id="popup" class="modal">
+        <span class="closebtn" onclick="hidepopup()">&times;</span>
+        <h2>Get 10% off your first purchase!</h2>
+        <p>Sign up with your email to receive a discount!</p>
+        <input type="email" name="email" id="email" 
+        placeholder="someone@gmail.com" required>
+        <button class="claimBtn" onclick="submit()">Claim Discount</button>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
