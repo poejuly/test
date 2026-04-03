@@ -22,3 +22,14 @@ function submit(){
         alert("Please enter your email address to receive the discount code.");
     }
 }
+
+// nav toggle for small screen
+
+document.addEventListener('DOMContentLoaded', function() {
+    const navToggle = document.querySelector('.nav-toggle');
+    const nav = document.getElementById('primary-navigation');
+
+    navToggle.addEventListener('click', function() {
+        nav.classList.toggle('open');
+    });
+});

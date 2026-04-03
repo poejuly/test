@@ -30,7 +30,60 @@ nav ul li a{
     color: #fff;
     font-size: 18px;
 }
+/* Responsive nav toggle button */
+.nav-toggle{
+    display: none;
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 24px;
+    cursor: pointer;
+}
+nav.nav{
+    display: block;
+}
+nav .nav-links{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+}
 
+/* Small screen: hide nav by default, show when open */
+@media screen and (max-width:768px){
+    .nav-toggle{
+        display: block;
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        z-index: 1200;
+    }
+    nav.nav{
+        position: absolute;
+        top: 60px;
+        left: 0;
+        right: 0;
+        background-color: #795548;
+        display: none;
+        z-index: 1150;
+        padding: 8px 5%;
+    }
+    nav.nav.open{
+        display: block;
+    }
+    nav .nav-links{
+        flex-direction: column;
+        gap: 15px;
+    }
+    nav .nav-links li{
+        text-align: center;
+    }
+    nav .nav-links a{
+        display: block;
+        padding: 8px 12px;
+        color: #FFF3E0;
+    }
+}
 /* hero section */
 .hero{
     /* display: flex;
